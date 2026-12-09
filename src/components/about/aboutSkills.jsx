@@ -1,7 +1,7 @@
-import { Box, Grid, styled, Typography } from "@mui/material";
+import { Box, Grid, styled, Typography, Tooltip } from "@mui/material";
 import skillsData from "../../utils/skills";
 
-//Styling
+// Styling (unchanged)
 const Container = styled(Box)`
     width: 80%;
     margin: auto;
@@ -10,7 +10,6 @@ const Container = styled(Box)`
     align-items: center;
     gap: 20px;
     padding: 50px 0;
-    /* background-color: silver; */
 `
 
 const IconBox = styled(Box)(({ theme }) => ({
@@ -31,20 +30,23 @@ const IconBox = styled(Box)(({ theme }) => ({
     },
 }));
 
-
 const AboutSkills = () => {
     return (
         <>
             <Container>
-                <Typography textAlign={"center"} variant="h4">Professional <Typography variant="span" color="#c95bf5">Skillset</Typography></Typography>
+                <Typography textAlign={"center"} variant="h4">
+                    Professional <Typography variant="span" color="#c95bf5">Skillset</Typography>
+                </Typography>
 
                 <Grid container spacing={3}>
                     {
                         skillsData.map((skill) => (
                             <Grid key={skill.id} size={{ xs: 6, sm: 6, md: 3 }}>
-                                <IconBox>
-                                    <skill.icon />
-                                </IconBox>
+                                <Tooltip title={skill.name} arrow>
+                                    <IconBox>
+                                        <skill.icon />
+                                    </IconBox>
+                                </Tooltip>
                             </Grid>
                         ))
                     }

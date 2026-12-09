@@ -51,9 +51,12 @@ const AboutDetails = () => {
                 <Conatainer>
                     <AboutContent>
                         <Typography variant="h4" textAlign={"center"} marginBottom={4}>Know Who <Typography variant="span" color="#c95bf5">I'M</Typography></Typography>
-                        <Typography>Hi, I’m <Typography variant="span" color="#c95bf5">Touheed Ahmad</Typography> from <Typography variant="span" color="#c95bf5">Bahawalpur, Pakistan</Typography> — a passionate <Typography variant="span" color="#c95bf5">MERN Stack Developer</Typography> who loves turning ideas into powerful digital experiences.</Typography>
-                        <Typography>I completed my <Typography variant="span" color="#c95bf5">BS in Software Engineering</Typography> from The <Typography variant="span" color="#c95bf5">Islamia University of Bahawalpur (IUB)</Typography> and discovered my true passion for coding during my studies. Since then, I’ve been building modern, responsive, and dynamic web applications using <Typography variant="span" color="#c95bf5">MongoDB, Express.js, React.js, and Node.js.</Typography></Typography>
-                        <Typography>I enjoy creating clean <Typography variant="span" color="#c95bf5">UI designs, integrating APIs, and optimizing performance</Typography> to craft seamless user experiences. Beyond web development, I’m deeply interested in <Typography variant="span" color="#c95bf5">Blockchain, Cloud Technologies</Typography>, and how they shape the future of the web.</Typography>
+
+                        <Typography>Hi, I’m <Typography variant="span" color="#c95bf5">Touheed Ahmad</Typography> from <Typography variant="span" color="#c95bf5">Bahawalpur, Pakistan</Typography> — an aspiring <Typography variant="span" color="#c95bf5">Data Science Engineer</Typography> passionate about exploring data, discovering meaningful insights, and building intelligent solutions.</Typography>
+
+                        <Typography>I completed my <Typography variant="span" color="#c95bf5">BS in Software Engineering</Typography> from The <Typography variant="span" color="#c95bf5">Islamia University of Bahawalpur (IUB)</Typography>. My interest in programming and analytical problem-solving led me towards <Typography variant="span" color="#c95bf5">Data Science and Machine Learning</Typography>, where I enjoy transforming raw data into useful information and actionable insights.</Typography>
+
+                        <Typography>I work with <Typography variant="span" color="#c95bf5">Python, NumPy, pandas, Matplotlib, and Seaborn</Typography> for data analysis and visualization. I also explore Machine Learning algorithms, including <Typography variant="span" color="#c95bf5">Linear Regression, Logistic Regression, Decision Trees, Random Forest, XGBoost, and LightGBM</Typography>, while developing practical projects involving data preprocessing, feature engineering, model training, and evaluation.</Typography>
                     </AboutContent>
 
                     <Box>

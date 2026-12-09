@@ -49,7 +49,7 @@ const FirstSection = () => {
                 <Box>
                     <Typography style={{ marginBottom: 15 }} variant="h4">Hi There! 👋🏻</Typography>
                     <Typography style={{ marginBottom: 30 }} variant="h4">I'M <Typography variant="span" color="#c95bf5">TOUHEED AHMAD</Typography></Typography>
-                    <SkillHeading>Mern Stack Developer</SkillHeading>
+                    <SkillHeading>Data Science Engineer</SkillHeading>
                 </Box>
 
                 <Box>

@@ -72,30 +72,61 @@ const Projects = () => {
 
                 <Box marginTop={"5%"}>
                     <Grid container spacing={4}>
-                        {
-                            projects.map((project) => (
-                                <Grid key={project.id} size={{ lg: 4, md: 6, sm: 12 }}>
-                                    <ProjectContainer>
-                                        <Box>
-                                            <ProjectImage src={project.picture} alt="Project Picture" />
-                                        </Box>
+                        {["Data Science", "Web Development"].map((category) => {
+                            const categoryProjects = projects.filter(
+                                (project) => project.category === category
+                            );
 
-                                        <Box>
-                                            <Typography variant="h6" color="#c95bf5">{project.title}</Typography>
-                                        </Box>
+                            return (
+                                <Box key={category} sx={{ width: "100%", mb: 6 }}>
+                                    <Typography variant="h5" sx={{ mb: 3, fontWeight: 700 }}>
+                                        {category} Projects
+                                    </Typography>
 
-                                        <Box>
-                                            <ProjectDescription>{project.description}</ProjectDescription>
-                                        </Box>
+                                    <Grid container spacing={4}>
+                                        {categoryProjects.map((project) => (
+                                            <Grid key={project.id} size={{ lg: 4, md: 6, sm: 12 }}>
+                                                <ProjectContainer>
+                                                    <Box>
+                                                        <ProjectImage src={project.picture} alt={project.title} />
+                                                    </Box>
 
-                                        <ProjectButtonsContainer>
-                                            <ProjectButtons href={project.gitHub} target="blank" variant="contained">GitHub</ProjectButtons>
-                                            <ProjectButtons href={project.demo} target="blank" variant="contained">Live Demo</ProjectButtons>
-                                        </ProjectButtonsContainer>
-                                    </ProjectContainer>
-                                </Grid>
-                            ))
-                        }
+                                                    <Typography variant="h6" color="#c95bf5">
+                                                        {project.title}
+                                                    </Typography>
+
+                                                    <ProjectDescription>
+                                                        {project.description}
+                                                    </ProjectDescription>
+
+                                                    <ProjectButtonsContainer>
+                                                        <ProjectButtons
+                                                            href={project.gitHub}
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            variant="contained"
+                                                        >
+                                                            GitHub
+                                                        </ProjectButtons>
+
+                                                        {project.demo && (
+                                                            <ProjectButtons
+                                                                href={project.demo}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                                variant="contained"
+                                                            >
+                                                                Live Demo
+                                                            </ProjectButtons>
+                                                        )}
+                                                    </ProjectButtonsContainer>
+                                                </ProjectContainer>
+                                            </Grid>
+                                        ))}
+                                    </Grid>
+                                </Box>
+                            );
+                        })}
                     </Grid>
                 </Box>
             </Container>

@@ -1,7 +1,7 @@
-import { Box, Grid, styled, Typography } from "@mui/material";
+import { Box, Grid, styled, Typography, Tooltip } from "@mui/material";
 import toolsData from "../../utils/Tools";
 
-//Styling
+// Styling
 const Container = styled(Box)(({ theme }) => ({
     width: "80%",
     margin: "auto",
@@ -30,20 +30,23 @@ const IconBox = styled(Box)(({ theme }) => ({
     },
 }));
 
-
 const AboutTools = () => {
     return (
         <>
             <Container>
-                <Typography textAlign={"center"} variant="h4"><Typography variant="span" color="#c95bf5">Tools</Typography> i use</Typography>
+                <Typography textAlign={"center"} variant="h4">
+                    <Typography variant="span" color="#c95bf5">Tools</Typography> I Use
+                </Typography>
 
                 <Grid container spacing={3}>
                     {
                         toolsData.map((tool) => (
                             <Grid key={tool.id} size={{ xs: 6, sm: 6, md: 3 }}>
-                                <IconBox>
-                                    <tool.icon />
-                                </IconBox>
+                                <Tooltip title={tool.name} arrow>
+                                    <IconBox>
+                                        <tool.icon />
+                                    </IconBox>
+                                </Tooltip>
                             </Grid>
                         ))
                     }

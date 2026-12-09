@@ -1,21 +1,23 @@
-import { SiPostman, SiMongodb, SiMaterialdesign, SiShadcnui, SiClerk, SiGoogleauthenticator, SiSupabase, SiRender, SiVercel } from "react-icons/si";
+import { FaGithub, FaWindows } from "react-icons/fa";
 import { VscVscode } from "react-icons/vsc";
-import { FaGithub, FaWindows, FaCss3Alt } from "react-icons/fa";
+
+import {
+    SiJupyter,
+    SiGit,
+    SiKaggle,
+    SiAnaconda,
+    SiGooglecolab
+} from "react-icons/si";
 
 const toolsData = [
-    { id: 1, icon: VscVscode },           // VS Code
-    { id: 2, icon: SiPostman },          // Postman
-    { id: 3, icon: SiMongodb },          // MongoDB Compass
-    { id: 4, icon: SiMaterialdesign },   // Material UI
-    { id: 5, icon: FaCss3Alt },        // CSS
-    { id: 6, icon: FaGithub },         // GitHub
-    { id: 7, icon: FaWindows },       // Windows
-    { id: 8, icon: SiShadcnui },    // Shadcn Ui
-    { id: 9, icon: SiClerk },    // Clerk
-    { id: 10, icon: SiGoogleauthenticator },    // Google Authenticater
-    { id: 11, icon: SiSupabase },    // Supabase 
-    { id: 12, icon: SiRender },    // Render
-    { id: 13, icon: SiVercel },    // Vercel 
+    { id: 1, name: "Visual Studio Code", icon: VscVscode },
+    { id: 2, name: "Jupyter Notebook", icon: SiJupyter },
+    { id: 3, name: "Google Colab", icon: SiGooglecolab },
+    { id: 4, name: "Git", icon: SiGit },
+    { id: 5, name: "GitHub", icon: FaGithub },
+    { id: 6, name: "Kaggle", icon: SiKaggle },
+    { id: 7, name: "Anaconda", icon: SiAnaconda },
+    { id: 8, name: "Windows", icon: FaWindows },
 ];
 
 export default toolsData;

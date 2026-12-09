@@ -101,10 +101,13 @@ const SecondSection = () => {
                     <Box style={{ width: "70%" }}>
                         <Typography variant="h4" style={{ textAlign: "center" }}>LET ME <Typography variant="span" color="#c95bf5">INTRODUCE</Typography> MYSELF</Typography>
                         <Details>
-                            <Typography>I fell in love with programming and I have at least learnt something, I think… 🤷‍♂️</Typography>
-                            <Typography>I'm fluent in class <Typography variant="span" color="#c95bf5">Javascript.</Typography></Typography>
-                            <Typography>I'm passionate about building new <Typography variant="span" color="#c95bf5">web technologies and products.</Typography></Typography>
-                            <Typography>Whenever possible, I also apply my passion for developing products with <Typography variant="span" color="#c95bf5">Node.js</Typography> and <Typography variant="span" color="#c95bf5">Modern Javascript Library and Framework</Typography> like <Typography variant="span" color="#c95bf5">React.js.</Typography></Typography>
+                            <Typography>I am passionate about <Typography variant="span" color="#c95bf5">Data Science</Typography> and turning raw data into meaningful insights and solutions.</Typography>
+
+                            <Typography>I primarily work with <Typography variant="span" color="#c95bf5">Python</Typography> and libraries like NumPy, pandas, Matplotlib, and Seaborn for data analysis and visualization.</Typography>
+
+                            <Typography>I have developed skills in <Typography variant="span" color="#c95bf5">Data Cleaning, Exploratory Data Analysis (EDA), Feature Engineering, and Data Preprocessing.</Typography></Typography>
+
+                            <Typography>I also explore <Typography variant="span" color="#c95bf5">Machine Learning</Typography> algorithms such as Linear Regression, Logistic Regression, Decision Trees, Random Forest, and XGBoost to build practical predictive models.</Typography>
                         </Details>
                     </Box>
 
