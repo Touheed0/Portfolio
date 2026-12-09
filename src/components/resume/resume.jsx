@@ -5,7 +5,7 @@ import resumePage1 from "../../assets/Resume Page 1.jpg";
 import resumePage2 from "../../assets/Resume Page 2.jpg";
 
 // Styling
-const Container = styled(Box)(({ theme }) => ({
+const Container = styled(Box)(() => ({
     minHeight: "100vh",
     display: "flex",
     flexDirection: "column",
@@ -31,7 +31,7 @@ const ResumeImage = styled("img")(({ theme }) => ({
 }));
 
 
-const DownloadButton = styled(Button)(({ theme }) => ({
+const DownloadButton = styled(Button)(() => ({
     backgroundColor: "#c95bf5",
     color: "white",
     fontWeight: 600,

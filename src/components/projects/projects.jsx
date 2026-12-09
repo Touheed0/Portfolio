@@ -38,11 +38,11 @@ const ProjectImage = styled("img")({
     objectFit: "cover",
 })
 
-const ProjectDescription = styled(Typography)(({ theme }) => ({
+const ProjectDescription = styled(Typography)({
     fontSize: 12,
     textAlign: "justify",
-    lineHeight: 2
-}))
+    lineHeight: 2,
+});
 
 const ProjectButtonsContainer = styled(Box)`
     display: flex;
