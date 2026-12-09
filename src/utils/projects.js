@@ -1,27 +1,27 @@
 // 1 - Data Science Projects Images Imports
-import SantanderCustomerTransactionPrediction from "../assets/Data Science Projects/Santander Customer Transaction Prediction.jpg"
-import RainfallPredictioninAustralia from "../assets/Data Science Projects/Rainfall Prediction in Australia.png"
-import TelcoCustomerChurnPrediction from "../assets/Data Science Projects/Telco Customer Churn Prediction.png"
-import CreditRiskPrediction from "../assets/Data Science Projects/Credit Risk Prediction.png"
-import OnlineShoppersPurchaseIntentionPrediction from "../assets/Data Science Projects/Online Shoppers' Purchase Intention Prediction.jpg"
-import EmployeeAttritionPrediction from "../assets/Data Science Projects/Employee Attrition Prediction.png"
-import CreditCardDefaultPrediction from "../assets/Data Science Projects/Credit Card Default Prediction.png"
-import BankMarketingSubscriptionPrediction from "../assets/Data Science Projects/Bank Marketing Subscription Prediction.png"
-import BikeSharingDemandPrediction from "../assets/Data Science Projects/Bike Sharing Demand Prediction.jpg"
-import ApplianceEnergyConsumptionPrediction from "../assets/Data Science Projects/Appliance Energy Consumption Prediction.svg"
-import CarPricePrediction from "../assets/Data Science Projects/Car Price Prediction.png"
-import PredictHousePrices from "../assets/Data Science Projects/Predict House Prices.jpg"
-import MedicalInsuranceCostPrediction from "../assets/Data Science Projects/Medical Insurance Cost Prediction.png"
-import CaliforniaHousePricePrediction from "../assets/Data Science Projects/California House Price Prediction.webp"
+import SantanderCustomerTransactionPrediction from "../assets/Data Science Projects Pictures/Santander Customer Transaction Prediction.jpg"
+import RainfallPredictioninAustralia from "../assets/Data Science Projects Pictures/Rainfall Prediction in Australia.png"
+import TelcoCustomerChurnPrediction from "../assets/Data Science Projects Pictures/Telco Customer Churn Prediction.png"
+import CreditRiskPrediction from "../assets/Data Science Projects Pictures/Credit Risk Prediction.png"
+import OnlineShoppersPurchaseIntentionPrediction from "../assets/Data Science Projects Pictures/Online Shoppers' Purchase Intention Prediction.jpg"
+import EmployeeAttritionPrediction from "../assets/Data Science Projects Pictures/Employee Attrition Prediction.png"
+import CreditCardDefaultPrediction from "../assets/Data Science Projects Pictures/Credit Card Default Prediction.png"
+import BankMarketingSubscriptionPrediction from "../assets/Data Science Projects Pictures/Bank Marketing Subscription Prediction.png"
+import BikeSharingDemandPrediction from "../assets/Data Science Projects Pictures/Bike Sharing Demand Prediction.jpg"
+import ApplianceEnergyConsumptionPrediction from "../assets/Data Science Projects Pictures/Appliance Energy Consumption Prediction.svg"
+import CarPricePrediction from "../assets/Data Science Projects Pictures/Car Price Prediction.png"
+import PredictHousePrices from "../assets/Data Science Projects Pictures/Predict House Prices.jpg"
+import MedicalInsuranceCostPrediction from "../assets/Data Science Projects Pictures/Medical Insurance Cost Prediction.png"
+import CaliforniaHousePricePrediction from "../assets/Data Science Projects Pictures/California House Price Prediction.webp"
 
 // 2 - Web Development Projects Images Imports
-import blogApplication from "../assets/Projects/Blog Application.png";
-import flipKart from "../assets/Projects/FlipKart.png";
-import whatsApp from "../assets/Projects/WhatsApp.png";
-import portfolio from "../assets/Projects/Portfolio.png";
-import googleDocs from "../assets/Projects/Google Docs.png";
-import jobPortal from "../assets/Projects/Job Portal.png";
-import objectDetector from "../assets/Projects/Object Detector.png";
+import blogApplication from "../assets/Web Development Projects Pictures/Blog Application.png";
+import flipKart from "../assets/Web Development Projects Pictures/FlipKart.png";
+import whatsApp from "../assets/Web Development Projects Pictures/WhatsApp.png";
+import portfolio from "../assets/Web Development Projects Pictures/Portfolio.png";
+import googleDocs from "../assets/Web Development Projects Pictures/Google Docs.png";
+import jobPortal from "../assets/Web Development Projects Pictures/Job Portal.png";
+import objectDetector from "../assets/Web Development Projects Pictures/Object Detector.png";
 
 const projects = [
     // 1 - Data Science Projects Details
